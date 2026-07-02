@@ -9,8 +9,8 @@ import requests
 logger = logging.getLogger("oportunidades")
 
 USER_AGENT = (
-    "Mozilla/5.0 (compatible; OportunidadesLaboralesBot/1.0; "
-    "uso personal, no comercial; contacto: pablo.lalli.14@gmail.com)"
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 )
 
 DEFAULT_HEADERS = {

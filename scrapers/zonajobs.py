@@ -5,10 +5,13 @@ arquitectura Next.js con __NEXT_DATA__, así que reutilizamos la lógica de
 extracción de bumeran.py y solo cambiamos la URL base.
 """
 
+import logging
 from urllib.parse import quote
 
 from scrapers.base import extract_next_data, fetch
 from scrapers.bumeran import _dig_avisos
+
+logger = logging.getLogger("oportunidades")
 
 BASE_URL = "https://www.zonajobs.com.ar"
 
@@ -28,7 +31,11 @@ def search(keywords, max_results=25):
             continue
         data = extract_next_data(resp.text)
         if not data:
-            continue
+            logger.warning(
+                "ZonaJobs: la pagina ya no trae __NEXT_DATA__ (paso a ser SPA "
+                "client-side); scraper desactualizado, requiere API nueva"
+            )
+            break
         for aviso in _dig_avisos(data):
             url = aviso.get("url") or aviso.get("aviso_url") or ""
             if not url:

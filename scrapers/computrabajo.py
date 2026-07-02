@@ -41,8 +41,8 @@ def search(keywords, max_results=25):
                 continue
             vistos.add(url)
 
-            empresa_tag = art.select_one("p.dIB, .fs16, .box_offer_data")
-            ubicacion_tag = art.select_one("p.fs13, span.fc_base")
+            empresa_tag = art.select_one("a[offer-grid-article-company-url]")
+            ubicacion_tag = art.select_one("p.fs16.fc_base.mt5:not(.dFlex) span.mr10")
 
             resultados.append(
                 {

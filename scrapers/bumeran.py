@@ -5,9 +5,12 @@ como JSON dentro de <script id="__NEXT_DATA__">, lo cual es mucho más
 confiable que parsear el HTML/CSS renderizado (que cambia seguido).
 """
 
+import logging
 from urllib.parse import quote
 
 from scrapers.base import extract_next_data, fetch
+
+logger = logging.getLogger("oportunidades")
 
 BASE_URL = "https://www.bumeran.com.ar"
 
@@ -46,7 +49,11 @@ def search(keywords, max_results=25):
             continue
         data = extract_next_data(resp.text)
         if not data:
-            continue
+            logger.warning(
+                "Bumeran: la pagina ya no trae __NEXT_DATA__ (paso a ser SPA "
+                "client-side); scraper desactualizado, requiere API nueva"
+            )
+            break
         for aviso in _dig_avisos(data):
             url = aviso.get("url") or aviso.get("aviso_url") or ""
             if not url:

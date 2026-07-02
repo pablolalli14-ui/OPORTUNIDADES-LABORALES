@@ -8,9 +8,13 @@ módulo es un buen próximo paso cuando el usuario quiera profundizar esta
 fuente.
 """
 
+import logging
+
 from bs4 import BeautifulSoup
 
 from scrapers.base import fetch
+
+logger = logging.getLogger("oportunidades")
 
 BOLETIN_OFICIAL_URL = "https://www.boletinoficial.gob.ar/busquedaAvanzada/primera"
 CPACF_BOLSA_URL = "https://www.cpacf.org.ar/bolsadetrabajo"
@@ -75,8 +79,23 @@ def _search_cpacf(max_results):
 def search(keywords, max_results=25):
     resultados = []
     for kw in keywords:
-        resultados.extend(_search_boletin_oficial(kw, max_results))
-    resultados.extend(_search_cpacf(max_results))
+        parciales = _search_boletin_oficial(kw, max_results)
+        if not parciales:
+            logger.warning(
+                "Boletin Oficial: la busqueda de avisos es via AJAX/POST, no "
+                "por GET+params como asume este scraper; requiere rehacerse"
+            )
+            break
+        resultados.extend(parciales)
+
+    cpacf = _search_cpacf(max_results)
+    if not cpacf:
+        logger.warning(
+            "CPACF: la URL %s no existe (404); falta encontrar la URL real "
+            "de la bolsa de trabajo",
+            CPACF_BOLSA_URL,
+        )
+    resultados.extend(cpacf)
     return resultados[:max_results]
 
 

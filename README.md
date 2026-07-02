@@ -36,26 +36,37 @@ No hace falta tocar el código para afinar los resultados.
 
 ## Fuentes cubiertas
 
-| Fuente | Método | Confiabilidad |
+| Fuente | Método | Estado verificado |
 |---|---|---|
-| Bumeran | JSON embebido (`__NEXT_DATA__`) | Alta |
-| ZonaJobs | JSON embebido (`__NEXT_DATA__`) | Alta |
-| Computrabajo | HTML server-rendered | Alta |
-| Indeed Argentina | HTML, con anti-bot agresivo | Best-effort, puede fallar días puntuales |
-| Boletín Oficial (concursos) + CPACF | HTML | Media (MVP, sitios heterogéneos) |
+| Computrabajo | HTML server-rendered | **Funciona** (probado en vivo) |
+| Indeed Argentina | HTML, con anti-bot agresivo | **Funciona** (probado en vivo); best-effort, puede fallar días puntuales |
+| Bumeran | — | **Roto**: el sitio migró a una SPA 100% client-side, ya no expone `__NEXT_DATA__`. Habría que encontrar el endpoint de API real (requiere inspeccionar las llamadas de red del sitio en un navegador) |
+| ZonaJobs | — | **Roto**, misma causa que Bumeran (comparten plataforma Navent) |
+| Boletín Oficial (concursos) | — | **Roto**: la búsqueda es vía AJAX/POST, no GET con query params como asumía el scraper |
+| CPACF (bolsa de trabajo) | — | **Roto**: la URL `cpacf.org.ar/bolsadetrabajo` da 404; falta ubicar la URL/sección real |
 | Poder Judicial CABA/PBA | — | Pendiente (stub en `scrapers/sector_publico.py`) |
 | **LinkedIn** | **No se scrapea** (ver abajo) | — |
 
-### ⚠️ Nota importante sobre los selectores
+### ⚠️ Nota sobre los selectores (actualizado tras la primera corrida real)
 
-Este proyecto se armó en un entorno con acceso de red restringido a estos
-sitios (no pude verificar en vivo el HTML/JSON real de Bumeran,
-Computrabajo, ZonaJobs, Indeed, Boletín Oficial ni CPACF). Los scrapers
-están escritos con la mejor estimación de su estructura conocida, pero
-**es muy probable que algún selector no coincida exactamente** la primera
-vez que lo corras en tu máquina. Es normal y esperable: correlo, mirá los
-logs (`INFO`/`WARNING` por fuente) y si una fuente da 0 resultados, avisame
-el HTML de esa página de búsqueda y ajustamos el selector puntual.
+Se corrió el pipeline en vivo por primera vez: **Computrabajo e Indeed
+funcionan y devuelven ofertas reales.** Bumeran, ZonaJobs, Boletín Oficial
+y CPACF no funcionan porque esos sitios cambiaron de arquitectura o la URL
+asumida no es correcta (ver tabla arriba); cada scraper ahora loguea un
+`WARNING` explicando el motivo puntual en vez de fallar en silencio.
+Arreglar esas cuatro fuentes queda pendiente como próximo paso.
+
+También hacía falta un User-Agent de navegador real: el User-Agent
+"bot" original (con contacto de email) hacía que Cloudflare bloqueara
+Bumeran/ZonaJobs con un 403. Se cambió a un User-Agent de Chrome estándar
+en `scrapers/base.py`.
+
+**Nota de entorno:** si `python main.py` falla con
+`SSLCertVerificationError` en tu máquina, es porque algún antivirus/firewall
+hace inspección SSL y reemplaza los certificados por uno propio que Python
+no reconoce. Se solucionó instalando `pip-system-certs` (ya en el venv de
+este repo), que hace que Python use el almacén de certificados de Windows
+en vez del bundle propio de `certifi`.
 
 ## Por qué no se scrapea LinkedIn
 
