@@ -1,0 +1,79 @@
+# Perfil de búsqueda laboral de Pablo Lalli.
+# Editá este archivo para ajustar el matching sin tocar el código.
+
+keywords_incluir:
+  # Base / rol
+  - abogado
+  - abogada
+  - letrado
+  - asesor legal
+  - asesora legal
+  - asistente jurídico
+  - asistente juridico
+  - legal counsel
+  - legal advisor
+  - compliance
+  - paralegal senior
+  # Áreas de práctica priorizadas
+  - derecho de familia
+  - derecho penal
+  - niñez y adolescencia
+  - ninez y adolescencia
+  - nnya
+  - violencia de género
+  - violencia de genero
+  - derecho administrativo
+  - sector público
+  - sector publico
+  - concurso público
+  - concurso publico
+  # Docencia / valor agregado del profesorado + inglés C2
+  - docente derecho
+  - profesor derecho
+  - legal english
+  - bilingual lawyer
+  - international law
+
+keywords_excluir:
+  - pasantía sin remuneración
+  - pasantia sin remuneracion
+  - ad honorem
+
+ubicaciones:
+  - CABA
+  - Ciudad de Buenos Aires
+  - Capital Federal
+  - Florencio Varela
+  - GBA Sur
+  - Quilmes
+  - Berazategui
+  - Remoto
+  - Home Office
+
+# No se usa como filtro duro, solo suma puntaje si aparece.
+modalidades_valoradas:
+  - presencial
+  - hibrido
+  - híbrido
+  - remoto
+  - full-time
+  - part-time
+  - freelance
+
+seniority_prioridad:
+  senior: 3
+  semi-senior: 3
+  semi senior: 3
+  ssr: 3
+  jefe: 2
+  coordinador: 2
+  junior: 1
+  jr: 1
+
+idiomas_valorados:
+  - ingles
+  - inglés
+  - english
+
+# Cuántos resultados como máximo traer por sitio en cada corrida.
+max_resultados_por_sitio: 25
