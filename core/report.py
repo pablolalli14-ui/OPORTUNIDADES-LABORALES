@@ -13,12 +13,24 @@ def _paths(fecha):
     return base + ".md", base + ".csv"
 
 
-def generar_reporte(ofertas, fecha=None):
+def generar_reporte(ofertas, fecha=None, resumen_postulaciones=None):
     fecha = fecha or date.today().isoformat()
     md_path, csv_path = _paths(fecha)
 
     with open(md_path, "w", encoding="utf-8") as f:
         f.write(f"# Oportunidades laborales - {fecha}\n\n")
+
+        if resumen_postulaciones is not None:
+            f.write("## Postulaciones activas\n\n")
+            if not any(resumen_postulaciones.values()):
+                f.write("Todavía no registraste postulaciones "
+                        "(`python main.py track add ...`).\n\n")
+            else:
+                for estado, cantidad in resumen_postulaciones.items():
+                    if cantidad:
+                        f.write(f"- **{estado}:** {cantidad}\n")
+                f.write("\n")
+
         if not ofertas:
             f.write("No se encontraron ofertas nuevas hoy.\n")
         else:
