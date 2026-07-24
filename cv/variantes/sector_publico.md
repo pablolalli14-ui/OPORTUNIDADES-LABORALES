@@ -5,12 +5,14 @@ Florencio Varela, Buenos Aires · +54 11 6516-5861 · pablo.lalli.14@gmail.com
 
 ## Perfil
 
-Abogado (UBA) con experiencia en el sector público, orientado a la
-protección de derechos de niñas, niños y adolescentes y a la intervención en
-contextos de vulnerabilidad social. Tramito expedientes administrativos y
-judiciales, redacto oficios y articulo con organismos públicos, judiciales y
-territoriales. Trayectoria sostenida de trabajo con NNyA y en promoción de
-derechos humanos, tanto desde el ejercicio profesional como desde la
+Abogado (UBA) con experiencia en el sector público, especializado en la
+protección de derechos de niñas, niños y adolescentes en situaciones de alta
+complejidad: problemáticas de salud mental y consumos, ausencia de
+referentes afectivos, situación de calle y conflicto con la ley penal.
+Combino el abordaje jurídico —expedientes administrativos y judiciales,
+oficios, articulación interinstitucional— con la intervención territorial y
+el trabajo interdisciplinario. Más de una década de trabajo sostenido con
+NNyA y en promoción de derechos humanos, desde el ejercicio profesional, la
 docencia y la extensión universitaria. Maestría en Derecho Penal (UBA) en
 curso. Inglés C2.
 
@@ -18,10 +20,12 @@ curso. Inglés C2.
 
 **Abogado**
 Consejo de los Derechos de Niñas, Niños y Adolescentes — GCABA · Abril 2023 – Actualidad
-- Intervención en expedientes civiles vinculados a NNyA en situación de vulnerabilidad.
-- Redacción de oficios administrativos y judiciales dirigidos a juzgados, fiscalías y organismos de niñez.
-- Articulación con organismos públicos, judiciales y actores territoriales (escuelas, centros de salud, organizaciones comunitarias).
-- Seguimiento de actuaciones y coordinación de intervenciones interdisciplinarias con equipos de psicología y trabajo social.
+- Integro un equipo especializado, creado para intervenir en las situaciones de mayor complejidad de la Ciudad: NNyA con problemáticas de salud mental y consumos, sin referentes afectivos, en situación de calle y en conflicto con la ley penal.
+- Intervención en expedientes civiles y seguimiento de actuaciones judiciales y administrativas.
+- Redacción de oficios dirigidos a juzgados, fiscalías y organismos de niñez.
+- Intervención territorial cuando el caso lo requiere, más allá del abordaje estrictamente jurídico.
+- Articulación con organismos públicos, judiciales y actores territoriales (escuelas, centros de salud, dispositivos de salud mental, organizaciones comunitarias).
+- Trabajo interdisciplinario con equipos de psicología y trabajo social.
 
 **Abogado**
 Estudio Jurídico Lalli & Asociados · Enero 2019 – Actualidad
@@ -41,9 +45,9 @@ Dirección de Género — Municipalidad de Florencio Varela · Agosto 2017 – F
 ## Docencia y extensión en derechos humanos y niñez
 
 **Integrante de programas de extensión universitaria**
-Universidad de Buenos Aires · 2016 – 2021
+Universidad Nacional de Quilmes · 2016 – 2021
 - Participación sostenida en programas de promoción y protección de derechos humanos.
-- Coordinación de actividades lúdico-educativas con población en contexto de vulnerabilidad.
+- Actividades lúdico-educativas con población en contexto de vulnerabilidad.
 
 **Docente**
 Enseñá por Argentina · 2017 – 2018
@@ -51,7 +55,7 @@ Enseñá por Argentina · 2017 – 2018
 - Programa de liderazgo educativo con selección competitiva y formación continua.
 
 **Acompañamiento de programas socioeducativos**
-Secretaría de Educación — Florencio Varela · `[COMPLETAR: años]`
+Secretaría de Educación — Florencio Varela · Períodos 2016 – 2017 y 2022
 - Acompañamiento de la participación de NNyA del distrito en actividades lúdico-educativas.
 
 ## Formación
@@ -62,16 +66,14 @@ Secretaría de Educación — Florencio Varela · `[COMPLETAR: años]`
 
 ## Competencias
 
+- Abordaje de situaciones de alta complejidad en niñez y adolescencia
 - Redacción de oficios, dictámenes y actuaciones administrativas
 - Gestión de expedientes judiciales y administrativos
-- Articulación interinstitucional (poder judicial, organismos de niñez y género, municipios)
-- Trabajo interdisciplinario con equipos de psicología y trabajo social
+- Intervención territorial y trabajo interdisciplinario
+- Articulación interinstitucional (poder judicial, organismos de niñez y género, salud mental, municipios)
 - Inglés C2 (Proficient) · Paquete Office
 
 ---
-
-**Pendiente:** confirmar los años de los programas de la Secretaría de
-Educación de Florencio Varela.
 
 El export en Word está en `cv/exportados/Pablo_Lalli_CV_Sector_Publico.docx`
 (generado con `cv/exportados/build_cv.js`).

@@ -74,12 +74,14 @@ const doc = new Document({
       new Paragraph({
         spacing: { after: 60 },
         children: [new TextRun({
-          text: "Abogado (UBA) con experiencia en el sector público, orientado a la protección de derechos "
-            + "de niñas, niños y adolescentes y a la intervención en contextos de vulnerabilidad social. "
-            + "Tramito expedientes administrativos y judiciales, redacto oficios y articulo con organismos "
-            + "públicos, judiciales y territoriales. Trayectoria sostenida de trabajo con NNyA y en "
-            + "promoción de derechos humanos, tanto desde el ejercicio profesional como desde la docencia "
-            + "y la extensión universitaria. Maestría en Derecho Penal (UBA) en curso. Inglés C2.",
+          text: "Abogado (UBA) con experiencia en el sector público, especializado en la protección de "
+            + "derechos de niñas, niños y adolescentes en situaciones de alta complejidad: problemáticas "
+            + "de salud mental y consumos, ausencia de referentes afectivos, situación de calle y "
+            + "conflicto con la ley penal. Combino el abordaje jurídico —expedientes administrativos y "
+            + "judiciales, oficios, articulación interinstitucional— con la intervención territorial y el "
+            + "trabajo interdisciplinario. Más de una década de trabajo sostenido con NNyA y en promoción "
+            + "de derechos humanos, desde el ejercicio profesional, la docencia y la extensión "
+            + "universitaria. Maestría en Derecho Penal (UBA) en curso. Inglés C2.",
           size: 21,
         })],
       }),
@@ -90,10 +92,12 @@ const doc = new Document({
         "Consejo de los Derechos de Niñas, Niños y Adolescentes — GCABA",
         "Abril 2023 – Actualidad",
         [
-          "Intervención en expedientes civiles vinculados a NNyA en situación de vulnerabilidad.",
-          "Redacción de oficios administrativos y judiciales dirigidos a juzgados, fiscalías y organismos de niñez.",
-          "Articulación con organismos públicos, judiciales y actores territoriales (escuelas, centros de salud, organizaciones comunitarias).",
-          "Seguimiento de actuaciones y coordinación de intervenciones interdisciplinarias con equipos de psicología y trabajo social.",
+          "Integro un equipo especializado, creado para intervenir en las situaciones de mayor complejidad de la Ciudad: NNyA con problemáticas de salud mental y consumos, sin referentes afectivos, en situación de calle y en conflicto con la ley penal.",
+          "Intervención en expedientes civiles y seguimiento de actuaciones judiciales y administrativas.",
+          "Redacción de oficios dirigidos a juzgados, fiscalías y organismos de niñez.",
+          "Intervención territorial cuando el caso lo requiere, más allá del abordaje estrictamente jurídico.",
+          "Articulación con organismos públicos, judiciales y actores territoriales (escuelas, centros de salud, dispositivos de salud mental, organizaciones comunitarias).",
+          "Trabajo interdisciplinario con equipos de psicología y trabajo social.",
         ],
       ),
       ...job(
@@ -127,11 +131,11 @@ const doc = new Document({
       heading("Docencia y extensión en derechos humanos y niñez"),
       ...job(
         "Integrante de programas de extensión universitaria",
-        "Universidad de Buenos Aires",
+        "Universidad Nacional de Quilmes",
         "2016 – 2021",
         [
           "Participación sostenida en programas de promoción y protección de derechos humanos.",
-          "Coordinación de actividades lúdico-educativas con población en contexto de vulnerabilidad.",
+          "Actividades lúdico-educativas con población en contexto de vulnerabilidad.",
         ],
       ),
       ...job(
@@ -146,7 +150,7 @@ const doc = new Document({
       ...job(
         "Acompañamiento de programas socioeducativos",
         "Secretaría de Educación — Florencio Varela",
-        "[COMPLETAR: años]",
+        "Períodos 2016 – 2017 y 2022",
         [
           "Acompañamiento de la participación de NNyA del distrito en actividades lúdico-educativas.",
         ],
@@ -167,10 +171,11 @@ const doc = new Document({
       ]}),
 
       heading("Competencias"),
+      bullet("Abordaje de situaciones de alta complejidad en niñez y adolescencia"),
       bullet("Redacción de oficios, dictámenes y actuaciones administrativas"),
       bullet("Gestión de expedientes judiciales y administrativos"),
-      bullet("Articulación interinstitucional (poder judicial, organismos de niñez y género, municipios)"),
-      bullet("Trabajo interdisciplinario con equipos de psicología y trabajo social"),
+      bullet("Intervención territorial y trabajo interdisciplinario"),
+      bullet("Articulación interinstitucional (poder judicial, organismos de niñez y género, salud mental, municipios)"),
       bullet("Inglés C2 (Proficient) · Paquete Office"),
     ],
   }],
