@@ -1,64 +1,77 @@
 # Pablo Jesús Lalli
 
-Abogado — Derecho Público, Niñez y Género
-📍 Florencio Varela, Buenos Aires
-📞 +54 11 6516-5861
-✉️ pablo.lalli.14@gmail.com
+Abogado
+Florencio Varela, Buenos Aires · +54 11 6516-5861 · pablo.lalli.14@gmail.com
 
-## Perfil profesional
+## Perfil
 
-Abogado con más de 5 años de experiencia en gestión pública, especializado
-en la intervención jurídica interdisciplinaria en contextos de
-vulnerabilidad social: niñez y adolescencia, género y encierro. Experiencia
-consolidada en la tramitación de expedientes administrativos y judiciales,
-elaboración de oficios, articulación con organismos públicos y judiciales,
-y trabajo en equipos interdisciplinarios. Actualmente cursando una Maestría
-en Derecho Penal (UBA), lo que suma una mirada técnica adicional a la
-intervención en casos complejos. Busco continuar mi desarrollo en
-organismos públicos, poder judicial o áreas de derechos humanos, aportando
-criterio técnico, capacidad de gestión y compromiso con la función pública.
+Abogado (UBA) con experiencia en el sector público, orientado a la
+protección de derechos de niñas, niños y adolescentes y a la intervención en
+contextos de vulnerabilidad social. Tramito expedientes administrativos y
+judiciales, redacto oficios y articulo con organismos públicos, judiciales y
+territoriales. Trayectoria sostenida de trabajo con NNyA y en promoción de
+derechos humanos, tanto desde el ejercicio profesional como desde la
+docencia y la extensión universitaria. Maestría en Derecho Penal (UBA) en
+curso. Inglés C2.
 
 ## Experiencia profesional
 
-**Abogado — Consejo de los Derechos de Niñas, Niños y Adolescentes (GCABA)**
-Abril 2023 – Actualidad
-- Intervención en expedientes civiles vinculados a NNyA en situación de vulnerabilidad, `[COMPLETAR: volumen aproximado de casos activos/año]`.
-- Elaboración de oficios administrativos y judiciales dirigidos a juzgados, fiscalías y organismos de niñez.
-- Articulación institucional con organismos públicos, judiciales y actores territoriales (escuelas, centros de salud, organizaciones comunitarias).
-- Seguimiento de actuaciones y coordinación de intervenciones interdisciplinarias (equipos de psicología, trabajo social).
+**Abogado**
+Consejo de los Derechos de Niñas, Niños y Adolescentes — GCABA · Abril 2023 – Actualidad
+- Intervención en expedientes civiles vinculados a NNyA en situación de vulnerabilidad.
+- Redacción de oficios administrativos y judiciales dirigidos a juzgados, fiscalías y organismos de niñez.
+- Articulación con organismos públicos, judiciales y actores territoriales (escuelas, centros de salud, organizaciones comunitarias).
+- Seguimiento de actuaciones y coordinación de intervenciones interdisciplinarias con equipos de psicología y trabajo social.
 
-**Abogado — Dirección de Género, Municipalidad de Florencio Varela**
-Agosto 2017 – Febrero 2018
-- Asistencia técnico-jurídica en casos de violencia de género, incluyendo asesoramiento a víctimas y elaboración de estrategias de intervención.
-- Articulación con organismos estatales (Poder Judicial, fuerzas de seguridad, salud) para garantizar la protección de derechos.
+**Abogado**
+Estudio Jurídico Lalli & Asociados · Enero 2019 – Actualidad
+- Gestión integral de casos de Derecho de Familia, Penal y Civil.
+- Redacción de escritos judiciales, negociación y asesoramiento directo a clientes.
 
-**Abogado — Cooperativa Damasco**
-Febrero 2021 – Febrero 2022
-- Acompañamiento jurídico a personas en contextos de encierro domiciliario, con enfoque social e interdisciplinario.
-- Gestión de trámites ante organismos públicos y asesoramiento legal continuo a una población en situación de vulnerabilidad.
+**Abogado**
+Cooperativa Damasco · Febrero 2021 – Febrero 2022
+- Acompañamiento jurídico a personas en contextos de encierro domiciliario.
+- Gestión de trámites ante organismos públicos y asesoramiento legal continuo, con enfoque interdisciplinario.
 
-**Abogado — Estudio Jurídico Lalli & Asociados** *(experiencia complementaria)*
-Enero 2019 – Actualidad
-- Gestión de casos de Derecho de Familia y Penal, con trato directo con clientes y redacción de escritos judiciales — experiencia que aporta una perspectiva práctica del litigio a la gestión administrativa.
+**Abogado**
+Dirección de Género — Municipalidad de Florencio Varela · Agosto 2017 – Febrero 2018
+- Asistencia técnico-jurídica en casos de violencia de género, con asesoramiento a víctimas.
+- Articulación con Poder Judicial, fuerzas de seguridad y organismos de salud para la protección de derechos.
 
-## Formación académica
+## Docencia y extensión en derechos humanos y niñez
 
-- Maestría en Derecho Penal — Universidad de Buenos Aires (2022 – Actualidad)
-- Profesorado para la Enseñanza Media y Superior en Derecho — UCA (2017 – 2018)
-- Abogado — Universidad de Buenos Aires (2009 – 2014)
+**Integrante de programas de extensión universitaria**
+Universidad de Buenos Aires · 2016 – 2021
+- Participación sostenida en programas de promoción y protección de derechos humanos.
+- Coordinación de actividades lúdico-educativas con población en contexto de vulnerabilidad.
 
-## Competencias clave para gestión pública
+**Docente**
+Enseñá por Argentina · 2017 – 2018
+- Docencia en escuelas de la Ciudad de Buenos Aires con población en contexto de vulnerabilidad social.
+- Programa de liderazgo educativo con selección competitiva y formación continua.
+
+**Acompañamiento de programas socioeducativos**
+Secretaría de Educación — Florencio Varela · `[COMPLETAR: años]`
+- Acompañamiento de la participación de NNyA del distrito en actividades lúdico-educativas.
+
+## Formación
+
+- **Maestría en Derecho Penal** — Universidad de Buenos Aires · 2022 – Actualidad
+- **Profesorado para la Enseñanza Media y Superior en Derecho** — UCA · 2017 – 2018
+- **Abogado** — Universidad de Buenos Aires · 2009 – 2014
+
+## Competencias
 
 - Redacción de oficios, dictámenes y actuaciones administrativas
-- Articulación interinstitucional (poder judicial, organismos de niñez/género, municipios)
-- Gestión de expedientes bajo criterios de vulnerabilidad social
-- Trabajo interdisciplinario (equipos técnicos, psicología, trabajo social)
-- Manejo de procesos de concursos públicos y normativa administrativa
-- Inglés C2 (Proficient) — útil en organismos con cooperación internacional o derechos humanos
-
-## Otros
-
-- Paquete Office (nivel usuario)
+- Gestión de expedientes judiciales y administrativos
+- Articulación interinstitucional (poder judicial, organismos de niñez y género, municipios)
+- Trabajo interdisciplinario con equipos de psicología y trabajo social
+- Inglés C2 (Proficient) · Paquete Office
 
 ---
-Ver `cv/recomendaciones_puestos.md` para los tipos de puesto sugeridos con esta variante.
+
+**Pendiente:** confirmar los años de los programas de la Secretaría de
+Educación de Florencio Varela.
+
+El export en Word está en `cv/exportados/Pablo_Lalli_CV_Sector_Publico.docx`
+(generado con `cv/exportados/build_cv.js`).
